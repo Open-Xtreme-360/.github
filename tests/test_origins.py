@@ -54,7 +54,7 @@ class Origins(unittest.TestCase):
         self.assertFalse(self.run_quiet(origins.check)[0])
         self.write("b.c", "int b;\n")
         self.assertIn("b.c: no SPDX", self.run_quiet(origins.check)[1])
-        self.write("b.c", "// SPDX-License-Identifier: MIT\n// Origin: https://example.com/project (MIT)\n")
+        self.write("b.c", "// SPDX-License-Identifier: MIT\n// Origin" ": https://example.com/project (MIT)\n")
         self.assertIn("example.com/project is not in", self.run_quiet(origins.check)[1])
         self.write("THIRD_PARTY_NOTICES.md", "[Project](https://example.com/project) MIT\n")
         self.assertFalse(self.run_quiet(origins.check)[0])
