@@ -1,4 +1,5 @@
-# Each repository calls it: every source file says its license and origin, and each commit of a pull request is signed off.
+# Each repository calls it: every source file says its license and origin, and each commit that comes from outside is signed off.
+# Only the project's own people can have a branch in its repositories, so theirs aren't asked for it.
 name: origins
 on:
   workflow_call:
@@ -18,7 +19,7 @@ jobs:
           repository: Open-Xtreme-360/.github
           path: community
       - run: python3 community/tools/origins.py check project
-      - if: github.event_name == 'pull_request'
+      - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
