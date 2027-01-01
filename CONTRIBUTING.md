@@ -7,8 +7,8 @@ Thank you! Everything here takes five minutes to read.
 3. **English, as [Conventional Commits](https://www.conventionalcommits.org):** `feat: …`, `fix: …`, `docs: …`. The pull
    request's title too, as it becomes the commit.
 4. **Tests pass:** `tools/test.sh`. What you fix or add has a test, if it can run on a PC.
-5. **It's fast:** within [the limits](https://github.com/msntsroot/xtreme360/blob/main/docs/performance.md), measured with the
-   [test kit](https://github.com/msntsroot/xtreme360-testkit).
+5. **It's fast:** within [the limits](https://github.com/Open-Xtreme-360/open-xtreme360/blob/main/docs/performance.md), measured with the
+   [test kit](https://github.com/Open-Xtreme-360/open-xtreme360-testkit).
 6. **It's simple:** clear names, little code, comments only for what the code can't say, and nothing unused. Texts on the
    screen are short, in English and Portuguese.
 
