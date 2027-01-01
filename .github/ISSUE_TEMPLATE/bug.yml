@@ -17,6 +17,7 @@ body:
       required: true
   - type: textarea
     attributes:
-      label: Log
-      description: Xtreme360/default.log, on the hard drive. It may have your console's address at home; delete it first if you prefer.
-      render: text
+      label: Event log
+      description: |
+        Since 0.0.5: connect a USB drive, open Settings, System, press Y, and drop xtreme360-events.txt here. By FTP, it's Hdd1/Xtreme360/events.txt. It has no addresses, passwords or profile names.
+        Desde a 0.0.5: conecte um pendrive, abra Ajustes, Sistema, aperte Y, e solte aqui o xtreme360-events.txt.
