@@ -17,4 +17,4 @@ A free, open source launcher for Xbox 360 consoles with RGH or JTAG, and its plu
 [Português](https://github.com/Open-Xtreme-360/open-xtreme360/blob/main/docs/criar-plugins.md) ·
 **Take part:** [CONTRIBUTING](../CONTRIBUTING.md)
 
-Not affiliated with Microsoft; Xbox is its trademark. / Sem vínculo com a Microsoft; Xbox é marca dela.
+An independent project, not affiliated with the console's maker. Trademarks belong to their owners. / Projeto independente, sem vínculo com a fabricante do console. As marcas são dos seus donos.

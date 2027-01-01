@@ -14,7 +14,9 @@ Thank you! Everything here takes five minutes to read.
 
 ## Not accepted
 
-- Anything from Microsoft's development kit (XDK), its leaked copies or its system files
+- Anything from the official development kit (XDK), its leaked copies or its system files
 - Games, ROMs, BIOS files, or addresses to get them. Tests use free games only
+- Anything that gets around a protection, or makes an online service, a store or a shared library of games
+- Names of commercial games or the console maker's brand, in texts, pictures, tests or examples
 - Code whose license doesn't allow it here: GPL-3.0 and compatible ones, credited in `THIRD_PARTY_NOTICES.md`
 - Names, addresses, passwords or console keys, in files, pictures or logs
