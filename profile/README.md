@@ -10,6 +10,7 @@ A free, open source launcher for Xbox 360 consoles with RGH or JTAG, and its plu
 | [open-xtreme360](https://github.com/Open-Xtreme-360/open-xtreme360) | The launcher / O launcher |
 | [open-xtreme360-emulators](https://github.com/Open-Xtreme-360/open-xtreme360-emulators) | NES, SNES, Mega Drive, Game Boy, GBA, PS1 |
 | [open-xtreme360-browser](https://github.com/Open-Xtreme-360/open-xtreme360-browser) | Simple web pages / Páginas simples |
+| [open-xtreme360-notepad](https://github.com/Open-Xtreme-360/open-xtreme360-notepad) | Reads texts and logs / Lê textos e logs |
 | [open-xtreme360-server](https://github.com/Open-Xtreme-360/open-xtreme360-server) | Your own games, from your computer / Seus jogos, do computador |
 | [open-xtreme360-testkit](https://github.com/Open-Xtreme-360/open-xtreme360-testkit) | Tries it on a console, with free games / Testa no console, com jogos livres |
 
