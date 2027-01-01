@@ -16,3 +16,5 @@ A free, open source launcher for Xbox 360 consoles with RGH or JTAG, and its plu
 **Make a plug-in:** [English](https://github.com/msntsroot/xtreme360/blob/main/docs/plugins.md) ·
 [Português](https://github.com/msntsroot/xtreme360/blob/main/docs/criar-plugins.md) ·
 **Take part:** [CONTRIBUTING](../CONTRIBUTING.md)
+
+Not affiliated with Microsoft; Xbox is its trademark. / Sem vínculo com a Microsoft; Xbox é marca dela.
