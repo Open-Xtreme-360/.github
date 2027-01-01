@@ -1,0 +1,22 @@
+name: Something is wrong
+description: Algo deu errado. Você pode escrever em português.
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened, and what you were doing
+      description: O que aconteceu e o que você estava fazendo. A photo of the TV helps.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version and console
+      description: In Settings, System. Em Ajustes, Sistema.
+      placeholder: 0.0.3, Corona 4 GB RGH
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Log
+      description: Xtreme360/default.log, on the hard drive. It may have your console's address at home; delete it first if you prefer.
+      render: text
