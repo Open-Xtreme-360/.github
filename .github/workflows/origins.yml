@@ -1,0 +1,33 @@
+# Each repository calls it: every source file says its license and origin, and each commit of a pull request is signed off.
+name: origins
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  origins:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          path: project
+      - uses: actions/checkout@v4
+        with:
+          repository: Open-Xtreme-360/.github
+          path: community
+      - run: python3 community/tools/origins.py check project
+      - if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          missing=0
+          for commit in $(git -C project rev-list --no-merges "$BASE..$HEAD"); do
+            if ! git -C project show -s --format=%B "$commit" | grep -q '^Signed-off-by: .* <.*>'; then
+              git -C project show -s --format='%h %s: not signed off. Use git commit -s' "$commit"
+              missing=1
+            fi
+          done
+          exit $missing
